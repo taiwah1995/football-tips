@@ -1,25 +1,25 @@
 {
+  "updated_through": "2026-11-28",
   "bands": [
     {
-      "decided": 110,
+      "label": "53%",
       "hits": 54,
-      "label": "53%"
+      "decided": 107
     },
     {
-      "decided": 158,
-      "hits": 71,
-      "label": "54%"
+      "label": "54%",
+      "hits": 72,
+      "decided": 155
     },
     {
-      "decided": 43,
-      "hits": 28,
-      "label": "56%"
+      "label": "56%",
+      "hits": 29,
+      "decided": 45
     },
     {
-      "decided": 26,
+      "label": "57% 或以上",
       "hits": 15,
-      "label": "57% 或以上"
+      "decided": 26
     }
-  ],
-  "updated_through": "2026-11-27"
+  ]
 }
