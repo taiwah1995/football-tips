@@ -1085,8 +1085,8 @@
    "item": "①單場推介",
    "kind": "part",
    "stake": 1800,
-   "payout": null,
-   "profit": null,
+   "payout": 1184,
+   "profit": -616,
    "units": 18
   },
   {
@@ -1094,8 +1094,8 @@
    "item": "②穩陣過關",
    "kind": "part",
    "stake": 200,
-   "payout": null,
-   "profit": null,
+   "payout": 175,
+   "profit": -25,
    "units": 2
   },
   {
@@ -1103,8 +1103,8 @@
    "item": "③刀仔鋸大樹",
    "kind": "part",
    "stake": 240,
-   "payout": null,
-   "profit": null,
+   "payout": 117.78,
+   "profit": -122.22,
    "units": 2.4
   },
   {
@@ -1112,8 +1112,8 @@
    "item": "當日總結（三項加總）",
    "kind": "day-total",
    "stake": 2240,
-   "payout": null,
-   "profit": null,
+   "payout": 1476.78,
+   "profit": -763.22,
    "units": 22.4
   },
   {
@@ -1144,5 +1144,5 @@
    "units": 22
   }
  ],
- "updated_at_hkt": "2026-11-29 08:57"
+ "updated_at_hkt": "2026-11-29 13:29"
 }

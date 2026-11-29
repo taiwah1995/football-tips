@@ -4436,7 +4436,7 @@
     "stake": 2,
     "stake_label": "注碼2注（$200）",
     "combined_odds": 3.15,
-    "status": "locked",
+    "status": "settled",
     "legs": [
      {
       "ko": "23:00",
@@ -4444,8 +4444,8 @@
       "pick": "昆士柏流浪",
       "market": "讓球 主勝 [0/-0.5]",
       "odds": "1.80",
-      "result": "",
-      "wl": ""
+      "result": "1-1",
+      "wl": "LH"
      },
      {
       "ko": "01:00",
@@ -4453,10 +4453,16 @@
       "pick": "拉素",
       "market": "讓球 客勝 [0/-0.5]",
       "odds": "1.75",
-      "result": "",
-      "wl": ""
+      "result": "1-2",
+      "wl": "W"
      }
-    ]
+    ],
+    "wl": "LH",
+    "payout": 175.0,
+    "profit": -25.0,
+    "combined_odds_effective": 0.875,
+    "footer_line1": "全中過關賠率：3.15倍｜注碼2注（$200）",
+    "footer_line2": "派彩$175.00 · 盈虧-$25.00（公開頁口徑；半輸過關：LH腳×0.5 × W腳1.75＝0.875倍）"
    },
    "stable_none": false,
    "daozi_lock": {
@@ -4480,8 +4486,8 @@
       "confidence": 54,
       "stars": 3,
       "count_in_single_sample": true,
-      "result": "",
-      "wl": ""
+      "result": "2-1",
+      "wl": "W"
      },
      {
       "ko": "16:30",
@@ -4492,8 +4498,8 @@
       "confidence": 54,
       "stars": 3,
       "count_in_single_sample": true,
-      "result": "",
-      "wl": ""
+      "result": "0-3",
+      "wl": "L"
      },
      {
       "ko": "23:00",
@@ -4504,8 +4510,8 @@
       "confidence": 56,
       "stars": 4,
       "count_in_single_sample": true,
-      "result": "",
-      "wl": ""
+      "result": "1-1",
+      "wl": "LH"
      },
      {
       "ko": "01:00",
@@ -4517,8 +4523,8 @@
       "confidence": 56,
       "stars": 4,
       "count_in_single_sample": true,
-      "result": "",
-      "wl": ""
+      "result": "1-2",
+      "wl": "W"
      },
      {
       "ko": "08:58",
@@ -4530,14 +4536,19 @@
       "confidence": 54,
       "stars": 3,
       "count_in_single_sample": true,
-      "result": "",
-      "wl": ""
+      "result": "0-1",
+      "wl": "W"
      }
     ],
     "stake": 240,
     "note": "用戶 2026-11-28 11:37 親自指定五腳（今日兩層對照第 1、2、3、6、7 張）並指示出 Slack 加上網；每組合$40×6＝總注$240（刀仔永遠五串六、每組合$40）；鎖版後禁止自動重排／重揀",
-    "status": "locked",
-    "settled": false
+    "status": "settled",
+    "settled": true,
+    "wl": "L",
+    "payout": 117.78,
+    "profit": -122.22,
+    "combos_paid": "1/6",
+    "page_footer": "每注$40×6＝投注$240｜派彩$117.78｜盈−$122.22（1/6；普雷斯頓雄獅W 2-1 × 比斯活特城L 0-3 × 昆士柏流浪LH 1-1 × 拉素W 1-2 × 河床W 0-1）"
    }
   },
   {
@@ -4669,5 +4680,5 @@
    "daozi_none": true
   }
  ],
- "updated_at_hkt": "2026-11-29 08:59"
+ "updated_at_hkt": "2026-11-29 13:29"
 }
