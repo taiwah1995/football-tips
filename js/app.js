@@ -6,7 +6,7 @@
   'use strict';
 
   const DATA_BASE = 'data';
-  const APP_DATA_VERSION = 'football199';
+  const APP_DATA_VERSION = 'football200';
   /** 馬膽 stake, same convention as the ledger heading: 獨贏 $100 · 位置 $300. */
   const STAKE_WIN = 100;
   const STAKE_PLACE = 300;
@@ -5753,7 +5753,7 @@
     const latest = days.reduce((best, day) => (!best || day.date > best.date ? day : best), null);
     const selected = days.find((day) => day.date === wanted) || latest;
     const updated = latest ? latest.date : '';
-    pageTitle.textContent = '波盤推介';
+    pageTitle.textContent = '⚽️波盤推介⚽️';
     pageSub.classList.remove('subtitle-profit');
     pageSub.hidden = false;
     if (!selected) {
@@ -5835,7 +5835,7 @@
     viewCombo.hidden = true;
     viewFootball.hidden = false;
     btnBack.hidden = false;
-    pageTitle.textContent = '波盤推介';
+    pageTitle.textContent = '⚽️波盤推介⚽️';
     pageSub.classList.remove('subtitle-profit');
     pageSub.hidden = false;
     pageSub.textContent = '載入中…';
