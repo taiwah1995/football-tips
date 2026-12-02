@@ -5753,7 +5753,7 @@
     const latest = days.reduce((best, day) => (!best || day.date > best.date ? day : best), null);
     const selected = days.find((day) => day.date === wanted) || latest;
     const updated = latest ? latest.date : '';
-    pageTitle.textContent = '⚽️波盤推介⚽️';
+    pageTitle.textContent = '波盤推介';
     pageSub.classList.remove('subtitle-profit');
     pageSub.hidden = false;
     if (!selected) {
@@ -5835,7 +5835,7 @@
     viewCombo.hidden = true;
     viewFootball.hidden = false;
     btnBack.hidden = false;
-    pageTitle.textContent = '⚽️波盤推介⚽️';
+    pageTitle.textContent = '波盤推介';
     pageSub.classList.remove('subtitle-profit');
     pageSub.hidden = false;
     pageSub.textContent = '載入中…';
