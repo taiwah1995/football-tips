@@ -4702,7 +4702,89 @@
       "stable": null,
       "stable_none": true,
       "daozi_none": true
+    },
+    {
+      "date": "2026-12-02",
+      "label": "12月2日",
+      "tips": [
+        {
+          "no": 1,
+          "ko": "04:15",
+          "ko_note": "",
+          "league": "英格蘭超級聯賽",
+          "match": "紐卡素 vs 曼聯",
+          "pick": "紐卡素",
+          "market": "讓球 主勝 [0/-0.5]",
+          "odds": "1.93",
+          "confidence": 56,
+          "stake": 2,
+          "status": "確認",
+          "reason": "曼聯排第 19 位、聯賽 10 場不勝，啱啱作客 0-4 輸賓福特，Maguire 停賽、中場 Baleba 同 Ugarte 缺陣；紐卡素主場 3 場不敗。",
+          "stars": 4,
+          "count_in_single_sample": true,
+          "parlay_types": [
+            "穩陣過關"
+          ],
+          "market_code": "HDC",
+          "note_gate": "水位過 1.75；盤口變動未核實；2026-11-04長期授權初選自動上網｜名單預計（待確認）",
+          "result": "",
+          "wl": ""
+        },
+        {
+          "no": 2,
+          "ko": "04:15",
+          "ko_note": "",
+          "league": "英格蘭超級聯賽",
+          "match": "般尼茅夫 vs 白禮頓",
+          "pick": "般尼茅夫",
+          "market": "讓球 主勝 [0/-0.5]",
+          "odds": "1.86",
+          "confidence": 56,
+          "stake": 2,
+          "status": "確認",
+          "reason": "般尼茅夫主場自上季起只輸 3 場，啱啱作客 2-1 贏富咸延續連勝；白禮頓防線崩潰，隊長 Dunk 缺陣、Boscagli 停賽、Vuskovic 同 Wieffer 成疑。",
+          "stars": 4,
+          "count_in_single_sample": true,
+          "parlay_types": [
+            "穩陣過關"
+          ],
+          "market_code": "HDC",
+          "note_gate": "水位過 1.75；盤口變動未核實；2026-11-04長期授權初選自動上網｜名單預計（待確認）",
+          "result": "",
+          "wl": ""
+        }
+      ],
+      "note": "日更主批次：公開單場 2 卡：FB9915 紐卡素 讓球 [0/-0.5] @1.93、FB9913 般尼茅夫 讓球 [0/-0.5] @1.86。有注私訊卡 4 張：FB9940 大阪飛腳 讓球 [0/+0.5] @1.88、FB9929 卡迪斯 讓球 [0/+0.5] @1.75、FB9957 米迪蘭特 讓球 [0/+0.5] @2.09、FB9887 洛杉磯FC 讓球 [0] @1.79；紙面 40 行；全日 46 場（有注 6 張，紙面 40）。穩陣二串一已鎖版：FB9915 紐卡素 [0/-0.5] @1.93 × FB9913 般尼茅夫 [0/-0.5] @1.86，2 注 $200。 刀仔 none（★4+ 可買場次 2 張，未達 10 張門檻）。盤口變動：未核實（留待核盤補核）。",
+      "stable": {
+        "type": "二串一",
+        "stake": 2,
+        "stake_label": "注碼2注（$200）",
+        "combined_odds": 3.59,
+        "status": "未結算",
+        "legs": [
+          {
+            "ko": "04:15",
+            "match": "紐卡素 vs 曼聯",
+            "pick": "紐卡素",
+            "market": "讓球 主勝 [0/-0.5]",
+            "odds": "1.93",
+            "result": "",
+            "wl": ""
+          },
+          {
+            "ko": "04:15",
+            "match": "般尼茅夫 vs 白禮頓",
+            "pick": "般尼茅夫",
+            "market": "讓球 主勝 [0/-0.5]",
+            "odds": "1.86",
+            "result": "",
+            "wl": ""
+          }
+        ]
+      },
+      "stable_none": false,
+      "daozi_none": true
     }
   ],
-  "updated_at_hkt": "2026-12-01 08:27"
+  "updated_at_hkt": "2026-12-02 08:01"
 }
