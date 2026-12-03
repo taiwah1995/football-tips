@@ -1178,7 +1178,34 @@
    "payout": 1586,
    "profit": 586,
    "units": 10
+  },
+  {
+   "date": "2026-12-02",
+   "item": "①單場推介",
+   "kind": "part",
+   "stake": 1200,
+   "payout": null,
+   "profit": null,
+   "units": 12
+  },
+  {
+   "date": "2026-12-02",
+   "item": "②穩陣過關",
+   "kind": "part",
+   "stake": 200,
+   "payout": 193,
+   "profit": -7,
+   "units": 2
+  },
+  {
+   "date": "2026-12-02",
+   "item": "當日總結（三項加總）",
+   "kind": "day-total",
+   "stake": 1400,
+   "payout": null,
+   "profit": null,
+   "units": 14
   }
  ],
- "updated_at_hkt": "2026-12-02 09:22"
+ "updated_at_hkt": "2026-12-03 08:40"
 }
