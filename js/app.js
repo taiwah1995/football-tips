@@ -6,7 +6,7 @@
   'use strict';
 
   const DATA_BASE = 'data';
-  const APP_DATA_VERSION = 'football215';
+  const APP_DATA_VERSION = 'football216';
   /** 馬膽 stake, same convention as the ledger heading: 獨贏 $100 · 位置 $300. */
   const STAKE_WIN = 100;
   const STAKE_PLACE = 300;
@@ -5567,6 +5567,7 @@
       bands: [
         { label: '53%', hits: 49, decided: 93 },
         { label: '54%', hits: 65, decided: 139 },
+        { label: '55%', hits: 0, decided: 0 },
         { label: '56%', hits: 27, decided: 42 },
         { label: '57% 或以上', hits: 15, decided: 26 },
       ],
@@ -5621,8 +5622,8 @@
       date
     );
     const source = allday && allday.source ? allday.source : '';
-    const chips = [1, 2, 3, 4, 5].map(footballStarChipHtml).join('') + footballStakeChipHtml(2) + footballStakeChipHtml(1) +
-      [53, 56, 57].map(footballConfChipHtml).join('');
+    const chips = [1, 2, 3, 4, 5].map(footballStarChipHtml).join('') + footballStakeChipHtml(2) +
+      [53, 55, 56, 57].map(footballConfChipHtml).join('');
     const starredHits = rows
       .filter((row) => footballRowStars(row) != null)
       .map((row) => ({ wl: footballResolvedWl(row) }));
@@ -5630,8 +5631,8 @@
       ? '<div class="fb-star-filter">' +
         '<div class="fb-star-chips" role="group" aria-label="星級篩選">' + chips + '</div>' +
         '<p class="fb-star-count">' + footballHitFraction(starredHits) + '</p></div>' +
-        '<ul class="fb-all-list">' + rows.map((row) => footballAllDayRowHtml(row, date)).join('') + '</ul>' +
-        footballConfStatsHtml(bandStats)
+        footballConfStatsHtml(bandStats) +
+        '<ul class="fb-all-list">' + rows.map((row) => footballAllDayRowHtml(row, date)).join('') + '</ul>'
       : '<p class="fb-pending">呢日未有全日分析</p>';
     const hitRows = rows
       .filter((row) => Number(row.stake) > 0)
