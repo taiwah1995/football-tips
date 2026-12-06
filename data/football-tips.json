@@ -4862,8 +4862,8 @@
      "parlay_types": [],
      "market_code": "HDC",
      "note_gate": "水位過 1.75；盤口變動未核實；發佈閘口 B 案（批核／11:00 自動發佈）｜名單預計（待確認）",
-     "result": "",
-     "wl": ""
+     "result": "0-0",
+     "wl": "WH"
     },
     {
      "no": 2,
@@ -4965,5 +4965,5 @@
    "daozi_none": true
   }
  ],
- "updated_at_hkt": "2026-12-06 10:47"
+ "updated_at_hkt": "2026-12-06 21:18"
 }
