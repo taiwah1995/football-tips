@@ -1,10 +1,10 @@
 {
- "updated_through": "2026-12-04",
+ "updated_through": "2026-12-05",
  "bands": [
   {
    "label": "53%",
    "hits": 66,
-   "decided": 126
+   "decided": 129
   },
   {
    "label": "54%",
@@ -13,8 +13,8 @@
   },
   {
    "label": "55%",
-   "hits": 0,
-   "decided": 0
+   "hits": 1,
+   "decided": 1
   },
   {
    "label": "56%",
