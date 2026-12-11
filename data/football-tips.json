@@ -5216,7 +5216,38 @@
    "stable": null,
    "stable_none": true,
    "daozi_none": true
+  },
+  {
+   "date": "2026-12-11",
+   "label": "12月11日",
+   "tips": [
+    {
+     "no": 1,
+     "ko": "04:00",
+     "ko_note": "",
+     "league": "西班牙甲組聯賽",
+     "match": "艾爾切 vs 西維爾",
+     "pick": "西維爾",
+     "market": "讓球 客勝 [0/-0.5]",
+     "odds": "1.75",
+     "confidence": 56,
+     "stake": 2,
+     "status": "確認",
+     "reason": "西維爾作客讓平半，近 3 場連勝兼近兩仗入 14 球，艾爾切主場 7 戰只得 1 分兼換帥動盪；西甲乙級 56% 達標，線平均 0.25 合淺盤要求，價 1.75 達門檻。",
+     "stars": 4,
+     "count_in_single_sample": true,
+     "parlay_types": [],
+     "market_code": "HDC",
+     "note_gate": "水位過 1.75；盤口變動未核實；發佈閘口 B 案（批核／11:00 自動發佈）｜名單預計（待確認）",
+     "result": "",
+     "wl": ""
+    }
+   ],
+   "note": "日更主批次：公開單場 1 卡：FB0372 西維爾 讓球 [0/-0.5] @1.75。有注私訊卡 2 張：FB0334 南墨爾本 讓球 [0/-0.5] @1.89、FB0373 烏甸尼斯 讓球 [0/+0.5] @1.86；紙面 19 行；全日 22 場（有注 3 張，紙面 19）。穩陣二串一 stable_none（合資格腳 1 腳，唔夠 2 腳）。 刀仔 none（★4+ 可買場次 1 張，未達 10 張門檻）。盤口變動：未核實（留待核盤補核）。",
+   "stable": null,
+   "stable_none": true,
+   "daozi_none": true
   }
  ],
- "updated_at_hkt": "2026-12-10 10:04"
+ "updated_at_hkt": "2026-12-11 08:38"
 }
