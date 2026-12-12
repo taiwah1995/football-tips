@@ -1354,20 +1354,20 @@
    "date": "2026-12-12",
    "item": "①單場推介",
    "kind": "part",
-   "stake": 2400,
+   "stake": 1800,
    "payout": null,
    "profit": null,
-   "units": 24
+   "units": 18
   },
   {
    "date": "2026-12-12",
    "item": "當日總結（三項加總）",
    "kind": "day-total",
-   "stake": 2600,
+   "stake": 2000,
    "payout": null,
    "profit": null,
-   "units": 26
+   "units": 20
   }
  ],
- "updated_at_hkt": "2026-12-12 10:02"
+ "updated_at_hkt": "2026-12-12 10:24"
 }
