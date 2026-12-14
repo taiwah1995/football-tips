@@ -1,15 +1,20 @@
 {
- "updated_through": "2026-12-12",
+ "updated_through": "2026-12-13",
  "bands": [
   {
+   "label": "52%",
+   "hits": 0,
+   "decided": 1
+  },
+  {
    "label": "53%",
-   "hits": 69,
-   "decided": 136
+   "hits": 70,
+   "decided": 139
   },
   {
    "label": "54%",
-   "hits": 74,
-   "decided": 161
+   "hits": 75,
+   "decided": 162
   },
   {
    "label": "55%",
@@ -18,8 +23,8 @@
   },
   {
    "label": "56%",
-   "hits": 37,
-   "decided": 64
+   "hits": 38,
+   "decided": 65
   },
   {
    "label": "57% 或以上",
