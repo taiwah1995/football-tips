@@ -1484,7 +1484,25 @@
    "payout": 366,
    "profit": -34,
    "units": 4
+  },
+  {
+   "date": "2026-12-19",
+   "item": "①單場推介",
+   "kind": "part",
+   "stake": 800,
+   "payout": null,
+   "profit": null,
+   "units": 8
+  },
+  {
+   "date": "2026-12-19",
+   "item": "day-total",
+   "kind": "day-total",
+   "stake": 800,
+   "payout": null,
+   "profit": null,
+   "units": 8
   }
  ],
- "updated_at_hkt": "2026-12-19 08:20"
+ "updated_at_hkt": "2026-12-19 10:12"
 }
