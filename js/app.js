@@ -6,7 +6,7 @@
   'use strict';
 
   const DATA_BASE = 'data';
-  const APP_DATA_VERSION = 'football279';
+  const APP_DATA_VERSION = 'football280';
   /** 馬膽 stake, same convention as the ledger heading: 獨贏 $100 · 位置 $300. */
   const STAKE_WIN = 100;
   const STAKE_PLACE = 300;
@@ -5560,7 +5560,9 @@
    * 2026-11-25: 註解要定期 update). The hard-coded fallback is the set
    * reported on 2026-11-25 (settled staked rows 2026-11-02 to 2026-11-24),
    * used only when the data file cannot be loaded. The weakest/strongest
-   * tags follow the loaded figures. */
+   * tags follow the loaded figures, but only bands with at least 20 decided
+   * matches are eligible for either tag (AI expert revision, 2026-12-21):
+   * a small-sample band is never labelled strongest or weakest. */
   function footballConfStatsHtml(bandStats) {
     const fallback = {
       updatedThrough: '2026-11-24',
@@ -5580,7 +5582,7 @@
         decided: Number(band.decided),
         rate: Number(band.decided) > 0 ? Number(band.hits) / Number(band.decided) : null,
       }))
-      .filter((band) => band.rate != null);
+      .filter((band) => band.rate != null && band.decided >= 20);
     let weakest = null;
     let strongest = null;
     rated.forEach((band) => {
@@ -5623,7 +5625,7 @@
     );
     const source = allday && allday.source ? allday.source : '';
     const chips = [1, 2, 3, 4, 5].map(footballStarChipHtml).join('') + footballStakeChipHtml(2) +
-      [53, 55, 56, 57].map(footballConfChipHtml).join('');
+      [53, 54, 55, 56, 57].map(footballConfChipHtml).join('');
     const starredHits = rows
       .filter((row) => footballRowStars(row) != null)
       .map((row) => ({ wl: footballResolvedWl(row) }));
