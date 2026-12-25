@@ -1496,7 +1496,7 @@
   },
   {
    "date": "2026-12-19",
-   "item": "day-total",
+   "item": "當日總結（三項加總）",
    "kind": "day-total",
    "stake": 800,
    "payout": 956,
@@ -1514,7 +1514,7 @@
   },
   {
    "date": "2026-12-20",
-   "item": "day-total",
+   "item": "當日總結（三項加總）",
    "kind": "day-total",
    "stake": 1800,
    "payout": 1050,
@@ -1532,7 +1532,7 @@
   },
   {
    "date": "2026-12-21",
-   "item": "day-total",
+   "item": "當日總結（三項加總）",
    "kind": "day-total",
    "stake": 0,
    "payout": 0,
@@ -1550,7 +1550,7 @@
   },
   {
    "date": "2026-12-22",
-   "item": "day-total",
+   "item": "當日總結（三項加總）",
    "kind": "day-total",
    "stake": 0,
    "payout": 0,
@@ -1568,7 +1568,7 @@
   },
   {
    "date": "2026-12-23",
-   "item": "day-total",
+   "item": "當日總結（三項加總）",
    "kind": "day-total",
    "stake": 0,
    "payout": 0,
@@ -1586,7 +1586,7 @@
   },
   {
    "date": "2026-12-24",
-   "item": "day-total",
+   "item": "當日總結（三項加總）",
    "kind": "day-total",
    "stake": 200,
    "payout": 360.0,
@@ -1604,7 +1604,7 @@
   },
   {
    "date": "2026-12-25",
-   "item": "day-total",
+   "item": "當日總結（三項加總）",
    "kind": "day-total",
    "stake": 0,
    "payout": null,
