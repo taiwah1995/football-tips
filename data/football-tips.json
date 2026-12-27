@@ -5789,6 +5789,15 @@
    "stable": null,
    "stable_none": true,
    "daozi_none": true
+  },
+  {
+   "date": "2026-12-27",
+   "label": "今日精選",
+   "tips": [],
+   "note": "今日無精選（全部紙面）",
+   "stable": null,
+   "stable_none": true,
+   "daozi_none": true
   }
  ],
  "updated_at_hkt": "2026-12-27 08:00"
