@@ -1634,8 +1634,8 @@
    "item": "①單場推介",
    "kind": "part",
    "stake": 0,
-   "payout": null,
-   "profit": null,
+   "payout": 0,
+   "profit": 0,
    "units": 0
   },
   {
@@ -1643,10 +1643,10 @@
    "item": "當日總結（三項加總）",
    "kind": "day-total",
    "stake": 0,
-   "payout": null,
-   "profit": null,
+   "payout": 0,
+   "profit": 0,
    "units": 0
   }
  ],
- "updated_at_hkt": "2026-12-27 11:00"
+ "updated_at_hkt": "2026-12-28 08:00"
 }
