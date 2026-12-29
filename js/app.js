@@ -6,7 +6,7 @@
   'use strict';
 
   const DATA_BASE = 'data';
-  const APP_DATA_VERSION = 'football305';
+  const APP_DATA_VERSION = 'football306';
   /** 馬膽 stake, same convention as the ledger heading: 獨贏 $100 · 位置 $300. */
   const STAKE_WIN = 100;
   const STAKE_PLACE = 300;
@@ -5383,7 +5383,7 @@
         escapeHtml(formatFbConfidence(row.confidence)) + '</span>';
     }
     return '<li class="fb-all-row"' +
-      (unrated ? ' data-unrated="1" hidden' : (stars == null ? '' : ' data-stars="' + stars + '"')) +
+      (unrated ? ' data-unrated="1"' : (stars == null ? '' : ' data-stars="' + stars + '"')) +
       ' data-stake="' + (Number.isFinite(stakeNum) ? stakeNum : '') + '"' +
       ' data-conf="' + (confNum == null ? '' : confNum) + '"' +
       ' data-wl="' + escapeAttr(footballResolvedWl(row)) + '">' +
@@ -5650,12 +5650,19 @@
     if (!panel) return;
     const selected = {};
     let any = false;
+    let starChipCount = 0;
     panel.querySelectorAll('input[data-fb-star]').forEach((input) => {
+      starChipCount += 1;
       if (input.checked) {
         selected[input.getAttribute('data-fb-star')] = true;
         any = true;
       }
     });
+    // Unrated rows （無評級， no 信心%) belong to the un-narrowed view: they
+    // show while every star chip is ticked, and hide only when the reader
+    // narrows to specific star levels (fix 2026-12-29: FB0997 never showed).
+    const allStarsSelected = starChipCount > 0 &&
+      Object.keys(selected).length === starChipCount;
     const stakeFilter = [];
     panel.querySelectorAll('input[data-fb-stake]').forEach((input) => {
       if (input.checked) stakeFilter.push(Number(input.getAttribute('data-fb-stake')));
@@ -5668,7 +5675,7 @@
     panel.querySelectorAll('.fb-all-row').forEach((row) => {
       const unrated = row.getAttribute('data-unrated') === '1';
       const stars = row.getAttribute('data-stars');
-      let show = any ? (!unrated && !!stars && !!selected[stars]) : true;
+      let show = any ? (unrated ? allStarsSelected : (!!stars && !!selected[stars])) : true;
       if (show && stakeFilter.length) show = stakeFilter.indexOf(Number(row.getAttribute('data-stake'))) !== -1;
       if (show && confFilter.length) show = confFilter.indexOf(Number(row.getAttribute('data-conf'))) !== -1;
       row.hidden = !show;
