@@ -6,7 +6,7 @@
   'use strict';
 
   const DATA_BASE = 'data';
-  const APP_DATA_VERSION = 'football312';
+  const APP_DATA_VERSION = 'football313';
   /** 馬膽 stake, same convention as the ledger heading: 獨贏 $100 · 位置 $300. */
   const STAKE_WIN = 100;
   const STAKE_PLACE = 300;
@@ -2513,7 +2513,7 @@
   function normalizeFootballWl(raw) {
     const text = String(raw == null ? '' : raw).trim();
     if (!text) return '';
-    const zh = { '全贏': 'W', '贏半': 'WH', '走盤': 'P', '輸半': 'LH', '全輸': 'L' };
+    const zh = { '全贏': 'W', '贏半': 'WH', '走盤': 'P', '輸半': 'LH', '全輸': 'L', '贏': 'W', '輸': 'L' };
     if (zh[text]) return zh[text];
     const up = text.toUpperCase().replace(/\s+/g, '');
     if (up === 'W' || up === 'WH' || up === 'P' || up === 'LH' || up === 'L') return up;
