@@ -1730,6 +1730,15 @@
   },
   {
    "date": "2027-01-01",
+   "item": "①單場推介（第二波）",
+   "kind": "part",
+   "stake": 0,
+   "payout": 0,
+   "profit": 0,
+   "units": 0
+  },
+  {
+   "date": "2027-01-01",
    "item": "當日總結（三項加總）",
    "kind": "day-total",
    "stake": 0,
