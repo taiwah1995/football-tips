@@ -922,10 +922,10 @@
    "date": "",
    "item": "累計總結（三項每日累積）",
    "kind": "cumulative",
-   "stake": 97880.0,
-   "payout": 100629.05,
-   "profit": 2749.05,
-   "units": 978.8
+   "stake": 103080.0,
+   "payout": 105010.05,
+   "profit": 1930.05,
+   "units": 1030.8
   },
   {
    "date": "2026-11-20",
@@ -1720,5 +1720,5 @@
    "units": 0
   }
  ],
- "updated_at_hkt": "2027-01-01 08:05 HKT"
+ "updated_at_hkt": "2027-01-01"
 }
