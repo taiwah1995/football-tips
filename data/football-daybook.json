@@ -1,6 +1,31 @@
 {
  "rows": [
   {
+   "date": "2027-01-02",
+   "item": "單場推介",
+   "stake": 400,
+   "units": 4,
+   "payout": null,
+   "profit": null
+  },
+  {
+   "date": "2027-01-02",
+   "item": "穩陣過關",
+   "stake": 200,
+   "units": 2,
+   "payout": null,
+   "profit": null
+  },
+  {
+   "date": "2027-01-02",
+   "item": "當日總結（三項加總）",
+   "kind": "day-total",
+   "stake": 600,
+   "units": 6,
+   "payout": null,
+   "profit": null
+  },
+  {
    "date": "2026-10-14",
    "item": "①單場推介",
    "kind": "part",
@@ -1747,5 +1772,5 @@
    "units": 0
   }
  ],
- "updated_at_hkt": "2027-01-02 08:10 HKT"
+ "updated_at_hkt": "2027-01-02 11:03 HKT"
 }
